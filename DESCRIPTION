@@ -1,0 +1,14 @@
+Package: KRRpkg
+Title: Kernel Ridge Regression with Gaussian Kernel
+Version: 0.1.0
+Authors@R: 
+    person("Hojeong", "You", email = "yooho1928@gmail.com", role = c("aut", "cre"))
+Description: Fits kernel ridge regression (KRR) with the Gaussian kernel
+    K(x, x') = exp(-rho * ||x - x'||^2) and computes predictions for new data.
+    The coefficients are obtained by alpha = (K + lambda I)^{-1} y.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: stats
+Suggests: ggplot2
+Config/roxygen2/version: 8.1.2
